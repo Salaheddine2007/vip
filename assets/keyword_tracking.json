@@ -2257,8 +2257,10 @@
       "volume": 30,
       "kd": 0,
       "intent": "",
-      "status": "pending",
-      "trunk": "reviews_comparisons"
+      "status": "published",
+      "trunk": "reviews_comparisons",
+      "posted_date": "2026-11-21",
+      "url": "/blog/iptv-nexus-review/"
     },
     {
       "keyword": "iptv gratuit",
