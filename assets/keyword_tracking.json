@@ -2169,8 +2169,10 @@
       "volume": 260,
       "kd": 15,
       "intent": "informational",
-      "status": "pending",
-      "source": "export"
+      "status": "published",
+      "source": "export",
+      "posted_date": "2026-11-28",
+      "url": "/blog/watch-4k-iptv/"
     },
     {
       "keyword": "iptv kijken",
