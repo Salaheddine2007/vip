@@ -2179,8 +2179,10 @@
       "volume": 140,
       "kd": 0,
       "intent": "informational",
-      "status": "pending",
-      "source": "iptvkoop-website"
+      "status": "published",
+      "source": "iptvkoop-website",
+      "posted_date": "2026-11-29",
+      "url": "/blog/iptv-kijken/"
     },
     {
       "keyword": "iptv app iphone",
