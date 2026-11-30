@@ -2199,8 +2199,10 @@
       "volume": 110,
       "kd": 0,
       "intent": "informational",
-      "status": "pending",
-      "source": "iptvkoop-website"
+      "status": "published",
+      "source": "iptvkoop-website",
+      "posted_date": "2026-11-30",
+      "url": "/blog/apps-iptv/"
     },
     {
       "keyword": "iptv kosten",
