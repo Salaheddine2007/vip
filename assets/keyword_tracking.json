@@ -2279,8 +2279,10 @@
       "volume": 90,
       "kd": 0,
       "intent": "informational",
-      "status": "pending",
-      "source": "iptvkoop-website"
+      "status": "published",
+      "source": "iptvkoop-website",
+      "posted_date": "2026-12-04",
+      "url": "/blog/iptv-application-for-windows/"
     },
     {
       "keyword": "iptv on vlc",
