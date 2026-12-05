@@ -2289,8 +2289,10 @@
       "volume": 70,
       "kd": 0,
       "intent": "informational",
-      "status": "pending",
-      "source": "iptvkoop-website"
+      "status": "published",
+      "source": "iptvkoop-website",
+      "posted_date": "2026-12-05",
+      "url": "/blog/iptv-on-vlc/"
     },
     {
       "keyword": "beste iptv app google tv",
