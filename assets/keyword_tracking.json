@@ -2319,8 +2319,10 @@
       "volume": 50,
       "kd": 0,
       "intent": "informational",
-      "status": "pending",
-      "source": "iptvkoop-website"
+      "status": "published",
+      "source": "iptvkoop-website",
+      "posted_date": "2026-12-06",
+      "url": "/blog/tv-iptv-android/"
     },
     {
       "keyword": "iptv tv providers",
