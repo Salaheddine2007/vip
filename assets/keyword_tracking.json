@@ -2359,8 +2359,10 @@
       "volume": 40,
       "kd": 0,
       "intent": "informational",
-      "status": "pending",
-      "source": "iptvkoop-website"
+      "status": "published",
+      "source": "iptvkoop-website",
+      "posted_date": "2026-12-08",
+      "url": "/blog/app-tv-iptv/"
     },
     {
       "keyword": "betrouwbare iptv",
